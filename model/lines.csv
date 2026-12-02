@@ -205,28 +205,28 @@ week,away,home,neutral,fav,spread,src
 10,TCU,Arizona,0,Arizona,7.5,close
 11,James Madison,UConn,0,James Madison,3.5,open
 11,Florida,Kentucky,0,Kentucky,3.5,close
-11,Illinois,UCLA,0,UCLA,8.5,close
-11,Houston,Colorado,0,Houston,9.5,close
-11,Northwestern,Ohio State,0,Ohio State,13.5,close
-11,Wake Forest,SMU,0,Wake Forest,2.5,close
-11,Duke,Miami,0,Miami,13.5,close
-11,Alabama,Vanderbilt,0,Alabama,16.5,close
+11,Illinois,UCLA,0,UCLA,10.5,close
+11,Houston,Colorado,0,Houston,8.5,close
+11,Northwestern,Ohio State,0,Ohio State,16.5,close
+11,Wake Forest,SMU,0,SMU,0.5,close
+11,Duke,Miami,0,Miami,16.5,close
+11,Alabama,Vanderbilt,0,Alabama,17.5,close
 11,Cincinnati,Iowa State,0,Iowa State,2.5,open
-11,Oregon State,Boise State,0,Boise State,13.5,close
-11,Ole Miss,Oklahoma,0,Ole Miss,1.5,close
-11,Michigan,Oregon,0,Oregon,10.5,close
-11,Baylor,BYU,0,BYU,7.5,close
+11,Oregon State,Boise State,0,Boise State,16.5,close
+11,Ole Miss,Oklahoma,0,Oklahoma,4.5,close
+11,Michigan,Oregon,0,Oregon,11.5,close
+11,Baylor,BYU,0,BYU,8.5,close
 11,USC,Indiana,0,Indiana,8.5,close
-11,Boston College,Notre Dame,0,Notre Dame,29.5,close
-11,Missouri,Georgia,0,Georgia,15.5,close
+11,Boston College,Notre Dame,0,Notre Dame,31.5,close
+11,Missouri,Georgia,0,Georgia,16.5,close
 11,Tennessee,Texas A&M,0,Tennessee,2.5,close
 11,Western Michigan,Akron,0,Western Michigan,14.5,open
 11,Kent State,Bowling Green,0,Bowling Green,5.5,open
 11,Texas Tech,Oklahoma State,0,Oklahoma State,3.5,close
-11,South Carolina,Arkansas,0,South Carolina,8.5,close
-11,Purdue,Iowa,0,Iowa,17.5,close
-11,Texas,LSU,0,LSU,4.5,close
-11,Utah,Arizona,0,Utah,3.5,close
+11,South Carolina,Arkansas,0,South Carolina,7.5,close
+11,Purdue,Iowa,0,Iowa,15.5,close
+11,Texas,LSU,0,LSU,5.5,close
+11,Utah,Arizona,0,Utah,2.5,close
 11,North Dakota State,Hawaii,0,North Dakota State,6.5,open
 11,Washington,Michigan State,0,Washington,4.5,open
 11,Kansas,West Virginia,0,West Virginia,2.5,open
@@ -258,3 +258,105 @@ week,away,home,neutral,fav,spread,src
 11,UNLV,New Mexico,0,New Mexico,14.5,open
 11,Troy,South Alabama,0,South Alabama,2.5,open
 11,Louisville,North Carolina,0,Louisville,3.5,open
+12,Miami (OH),Kent State,0,Miami (OH),9.5,open
+12,Ball State,Ohio,0,Ohio,10.5,open
+12,Eastern Michigan,Western Michigan,0,Western Michigan,14.5,open
+12,Central Michigan,Buffalo,0,Buffalo,2.5,open
+12,Akron,UMass,0,UMass,3.0,open
+12,Rice,Temple,0,Temple,4.0,open
+12,Iowa State,UCF,0,UCF,1.5,open
+12,Clemson,Duke,0,Duke,10.0,open
+12,Bowling Green,Toledo,0,Toledo,15.5,open
+12,Oregon,Michigan State,0,Oregon,18.5,close
+12,UTEP,Air Force,0,Air Force,21.5,open
+12,New Mexico,Wyoming,0,New Mexico,9.5,open
+12,Texas A&M,Oklahoma,0,Oklahoma,7.5,close
+12,Virginia Tech,Miami,0,Miami,21.5,close
+12,Ohio State,Nebraska,0,Ohio State,3.5,close
+12,Syracuse,Boston College,0,Syracuse,3.5,open
+12,Vanderbilt,Florida,0,Florida,13.5,close
+12,East Carolina,Army,0,Army,5.5,open
+12,BYU,Kansas,0,BYU,5.5,close
+12,Wisconsin,Purdue,0,Wisconsin,6.0,open
+12,Colorado,Cincinnati,0,Cincinnati,3.5,open
+12,Memphis,Navy,0,Memphis,3.5,open
+12,Houston,West Virginia,0,Houston,7.5,close
+12,Wake Forest,Georgia Tech,0,Wake Forest,21.5,close
+12,Northwestern,Minnesota,0,Northwestern,3.0,open
+12,Pittsburgh,Louisville,0,Louisville,12.5,open
+12,North Carolina,Virginia,0,Virginia,1.5,open
+12,Western Kentucky,Liberty,0,Liberty,16.5,open
+12,Iowa,Illinois,0,Iowa,9.5,close
+12,LSU,Tennessee,0,LSU,1.5,open
+12,UCLA,Michigan,0,UCLA,6.5,close
+12,Texas Tech,Baylor,0,Texas Tech,5.5,close
+12,NC State,Florida State,0,Florida State,8.5,open
+12,Indiana,Washington,0,Indiana,9.5,close
+12,Arkansas,Texas,0,Texas,18.5,close
+12,North Texas,Tulane,0,North Texas,7.5,open
+12,Georgia State,Marshall,0,Georgia State,1.5,open
+12,Maryland,USC,0,USC,17.5,close
+12,Arkansas State,Louisiana Tech,0,Louisiana Tech,14.5,open
+12,Arizona,Kansas State,0,Arizona,9.5,close
+12,Georgia,South Carolina,0,Georgia,15.5,close
+12,SMU,Notre Dame,0,Notre Dame,20.5,close
+12,Kentucky,Missouri,0,Missouri,5.5,open
+12,Utah,TCU,0,Utah,6.5,open
+12,San Diego State,Boise State,0,Boise State,16.5,open
+12,Oklahoma State,Arizona State,0,Oklahoma State,3.0,open
+12,Utah State,Oregon State,0,Oregon State,8.5,open
+12,Hawaii,Nevada,0,Nevada,4.5,open
+13,Miami (OH),Western Michigan,0,Western Michigan,7.0,open
+13,Kent State,Eastern Michigan,0,Eastern Michigan,5.5,open
+13,TCU,Texas Tech,0,Texas Tech,15.5,close
+13,Mississippi State,Ole Miss,0,Ole Miss,17.5,close
+13,Nebraska,Iowa,0,Iowa,4.5,close
+13,Buffalo,Akron,0,Buffalo,8.5,open
+13,Tulsa,UTSA,0,UTSA,1.5,open
+13,Toledo,Ohio,0,Toledo,4.0,open
+13,Florida,Florida State,0,Florida,6.5,close
+13,Temple,Memphis,0,Memphis,17.5,open
+13,North Dakota State,San Jose State,0,North Dakota State,11.5,open
+13,Air Force,New Mexico,0,New Mexico,6.5,open
+13,Texas,Texas A&M,0,Texas,10.5,close
+13,Minnesota,Wisconsin,0,Wisconsin,7.0,open
+13,West Virginia,Utah,0,Utah,25.5,close
+13,Michigan,Ohio State,0,Ohio State,10.5,close
+13,Notre Dame,Syracuse,0,Notre Dame,26.5,close
+13,Louisville,Kentucky,0,Louisville,3.5,close
+13,NC State,North Carolina,0,North Carolina,5.5,open
+13,Louisiana Tech,Georgia Southern,0,Georgia Southern,2.5,open
+13,Boston College,Miami,0,Miami,24.5,close
+13,Illinois,Northwestern,0,Northwestern,3.0,open
+13,LSU,Arkansas,0,LSU,13.5,open
+13,Florida Atlantic,East Carolina,0,East Carolina,2.5,open
+13,Kennesaw State,Western Kentucky,0,Kennesaw State,3.0,open
+13,UCF,Colorado,0,Colorado,2.5,open
+13,Liberty,Missouri State,0,Liberty,14.5,open
+13,Kansas State,Iowa State,0,Iowa State,4.5,open
+13,South Carolina,Clemson,0,South Carolina,4.0,open
+13,Virginia,Virginia Tech,0,Virginia Tech,3.5,open
+13,Duke,Wake Forest,0,Wake Forest,14.5,close
+13,USC,UCLA,0,USC,4.5,close
+13,Cincinnati,BYU,0,BYU,17.5,close
+13,Georgia Tech,Georgia,0,Georgia,36.5,close
+13,Jacksonville State,Delaware,0,Delaware,2.5,open
+13,Oklahoma,Missouri,0,Missouri,2.5,close
+13,Boise State,Colorado State,0,Boise State,21.0,open
+13,Kansas,Oklahoma State,0,Oklahoma State,6.5,open
+13,Tennessee,Vanderbilt,0,Tennessee,13.5,close
+13,Purdue,Indiana,0,Indiana,23.5,close
+13,Auburn,Alabama,0,Alabama,14.5,close
+13,Washington,Oregon,0,Oregon,14.5,close
+13,Arizona State,Arizona,0,Arizona,8.5,close
+13,Baylor,Houston,0,Houston,5.5,open
+13,Texas State,Utah State,0,Texas State,7.0,open
+14,Texas Tech,Utah,1,Utah,3.5,close
+14,San Diego State,Boise State,0,Boise State,17.5,close
+14,Wake Forest,Miami,1,Miami,3.5,close
+14,Texas,Georgia,1,Georgia,8.5,close
+14,UCLA,Indiana,1,Indiana,15.5,close
+14,Jacksonville State,Liberty,0,Liberty,13.5,close
+14,Louisiana Tech,Georgia Southern,0,Georgia Southern,2.5,close
+14,North Dakota State,New Mexico,0,New Mexico,7.0,close
+14,Toledo,Buffalo,1,Toledo,7.5,close

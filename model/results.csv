@@ -155,3 +155,209 @@ week,away,home,neutral,away_pts,home_pts
 10,Iowa,Northwestern,0,24,10
 10,Oklahoma,Florida,0,23,7
 10,West Virginia,Texas Tech,0,48,53
+11,Western Michigan,Akron,0,42,14
+11,Kent State,Bowling Green,0,28,33
+11,Ohio,Miami (OH),0,17,34
+11,Buffalo,Ball State,0,28,7
+11,Sacramento State,Central Michigan,0,7,28
+11,UMass,Toledo,0,0,24
+11,Memphis,South Florida,0,52,41
+11,Louisiana,UL Monroe,0,42,21
+11,Illinois,UCLA,0,14,22
+11,Florida State,Pittsburgh,0,16,10
+11,Houston,Colorado,0,32,42
+11,Missouri,Georgia,0,21,48
+11,Utah,Arizona,0,40,39
+11,Alabama,Vanderbilt,0,21,6
+11,Boston College,Notre Dame,0,7,41
+11,Texas,LSU,0,22,21
+11,Duke,Miami,0,25,36
+11,Tennessee,Texas A&M,0,22,7
+11,USC,Indiana,0,13,27
+11,Baylor,BYU,0,7,28
+11,Florida,Kentucky,0,21,14
+11,Texas Tech,Oklahoma State,0,52,27
+11,Wake Forest,SMU,0,49,7
+11,Purdue,Iowa,0,7,28
+11,Michigan,Oregon,0,7,31
+11,South Carolina,Arkansas,0,6,34
+11,Northwestern,Ohio State,0,19,28
+11,Oregon State,Boise State,0,41,46
+11,Cincinnati,Iowa State,0,13,41
+11,Syracuse,NC State,0,34,31
+11,Wisconsin,Maryland,0,21,24
+11,James Madison,UConn,0,22,46
+11,Georgia Tech,Clemson,0,20,6
+11,Nebraska,Rutgers,0,31,0
+11,East Carolina,Charlotte,0,17,16
+11,UAB,Temple,0,36,10
+11,Arkansas State,Coastal Carolina,0,21,28
+11,Kansas State,TCU,0,10,20
+11,Kennesaw State,Sam Houston,0,26,7
+11,New Mexico State,Missouri State,0,21,27
+11,FIU,Delaware,0,16,24
+11,Kansas,West Virginia,0,37,14
+11,California,Virginia,0,7,36
+11,Nevada,Northern Illinois,0,28,7
+11,Georgia Southern,Georgia State,0,34,17
+11,Jacksonville State,Western Kentucky,0,24,34
+11,Middle Tennessee,Liberty,0,23,28
+11,Fresno State,Texas State,0,35,37
+11,Auburn,Mississippi State,0,41,9
+11,Tulane,Rice,0,20,17
+11,Southern Miss,Louisiana Tech,0,31,63
+11,Arizona State,UCF,0,26,13
+11,Washington,Michigan State,0,21,14
+11,App State,Marshall,0,20,16
+11,Louisville,North Carolina,0,16,14
+11,Minnesota,Penn State,0,14,42
+11,San Jose State,Air Force,0,3,24
+11,Troy,South Alabama,0,14,27
+11,Florida Atlantic,Tulsa,0,21,38
+11,Stanford,Virginia Tech,0,40,22
+11,UNLV,New Mexico,0,21,17
+11,North Texas,UTSA,0,16,35
+11,Utah State,San Diego State,0,13,30
+11,Wyoming,UTEP,0,27,15
+11,Colorado State,Washington State,0,7,73
+11,North Dakota State,Hawaii,0,21,13
+11,Ole Miss,Oklahoma,0,17,24
+12,Eastern Michigan,Western Michigan,0,27,34
+12,Ball State,Ohio,0,28,35
+12,Miami (OH),Kent State,0,20,3
+12,Akron,UMass,0,34,33
+12,Central Michigan,Buffalo,0,21,40
+12,Rice,Temple,0,31,27
+12,Oregon,Michigan State,0,45,7
+12,Iowa State,UCF,0,17,48
+12,Clemson,Duke,0,20,10
+12,Bowling Green,Toledo,0,0,19
+12,UTEP,Air Force,0,3,52
+12,New Mexico,Wyoming,0,24,17
+12,Georgia,South Carolina,0,34,6
+12,Utah,TCU,0,38,17
+12,Chattanooga,Alabama,0,0,47
+12,UCLA,Michigan,0,16,18
+12,Arkansas,Texas,0,3,45
+12,SMU,Notre Dame,0,3,24
+12,Virginia Tech,Miami,0,20,28
+12,Indiana,Washington,0,24,27
+12,LSU,Tennessee,0,13,27
+12,BYU,Kansas,0,31,29
+12,Wake Forest,Georgia Tech,0,50,29
+12,Texas Tech,Baylor,0,20,10
+12,Ohio State,Nebraska,0,28,31
+12,Iowa,Illinois,0,34,17
+12,Kentucky,Missouri,0,14,28
+12,San Diego State,Boise State,0,22,20
+12,Maryland,USC,0,21,35
+12,Arizona,Kansas State,0,35,28
+12,Houston,West Virginia,0,34,31
+12,Texas A&M,Oklahoma,0,7,28
+12,Pittsburgh,Louisville,0,10,42
+12,Vanderbilt,Florida,0,27,34
+12,Wofford,Ole Miss,0,17,59
+12,Colorado,Cincinnati,0,28,35
+12,Syracuse,Boston College,0,15,27
+12,Northwestern,Minnesota,0,17,20
+12,Wisconsin,Purdue,0,42,10
+12,East Carolina,Army,0,10,6
+12,Memphis,Navy,0,34,38
+12,North Texas,Tulane,0,24,28
+12,North Carolina,Virginia,0,24,41
+12,Tennessee Tech,Mississippi State,0,16,34
+12,Western Kentucky,Liberty,0,14,45
+12,Charlotte,Tulsa,0,14,42
+12,Missouri State,Jacksonville State,0,20,25
+12,Middle Tennessee,Sam Houston,0,31,28
+12,South Florida,Florida Atlantic,0,14,35
+12,UL Monroe,App State,0,16,17
+12,Coastal Carolina,Louisiana,0,24,38
+12,Delaware,New Mexico State,0,42,30
+12,FIU,Kennesaw State,0,24,35
+12,Samford,Auburn,0,17,59
+12,NC State,Florida State,0,28,10
+12,Rutgers,Penn State,0,25,24
+12,Old Dominion,UConn,0,21,29
+12,Northern Illinois,North Dakota State,0,25,31
+12,Georgia Southern,Troy,0,45,7
+12,Georgia State,Marshall,0,27,28
+12,South Alabama,Southern Miss,0,40,35
+12,Washington State,Texas State,0,14,42
+12,UNLV,San Jose State,0,24,22
+12,Arkansas State,Louisiana Tech,0,3,48
+12,Stanford,California,0,44,28
+12,Colorado State,Fresno State,0,42,49
+12,UTSA,UAB,0,19,17
+12,Oklahoma State,Arizona State,0,30,27
+12,Utah State,Oregon State,0,24,31
+12,Hawaii,Nevada,0,8,16
+13,Kent State,Eastern Michigan,0,12,17
+13,Miami (OH),Western Michigan,0,28,24
+13,TCU,Texas Tech,0,27,48
+13,West Virginia,Utah,0,28,52
+13,Texas,Texas A&M,0,16,6
+13,Nebraska,Iowa,0,7,31
+13,Florida,Florida State,0,26,10
+13,Mississippi State,Ole Miss,0,17,41
+13,Tulsa,UTSA,0,22,28
+13,Buffalo,Akron,0,17,9
+13,Toledo,Ohio,0,34,31
+13,App State,South Alabama,0,13,20
+13,Temple,Memphis,0,35,31
+13,North Dakota State,San Jose State,0,38,31
+13,Air Force,New Mexico,0,19,42
+13,Minnesota,Wisconsin,0,5,28
+13,Georgia Tech,Georgia,0,0,63
+13,Notre Dame,Syracuse,0,52,17
+13,Tennessee,Vanderbilt,0,26,12
+13,Auburn,Alabama,0,30,23
+13,Boston College,Miami,0,11,45
+13,Duke,Wake Forest,0,7,31
+13,USC,UCLA,0,45,10
+13,Cincinnati,BYU,0,10,42
+13,Washington,Oregon,0,33,27
+13,Purdue,Indiana,0,14,41
+13,Arizona State,Arizona,0,21,42
+13,Oklahoma,Missouri,0,34,31
+13,Baylor,Houston,0,27,30
+13,Louisville,Kentucky,0,21,24
+13,Michigan,Ohio State,0,0,45
+13,NC State,North Carolina,0,6,35
+13,UConn,Wyoming,0,17,10
+13,Navy,Charlotte,0,28,26
+13,Central Michigan,Ball State,0,17,10
+13,Louisiana Tech,Georgia Southern,0,3,41
+13,Illinois,Northwestern,0,17,31
+13,LSU,Arkansas,0,25,10
+13,Florida Atlantic,East Carolina,0,42,16
+13,Kennesaw State,Western Kentucky,0,35,31
+13,Marshall,UL Monroe,0,27,17
+13,Southern Miss,Old Dominion,0,27,10
+13,UCF,Colorado,0,28,47
+13,Kansas State,Iowa State,0,20,38
+13,Army,Rice,0,35,17
+13,Coastal Carolina,James Madison,0,10,66
+13,Louisiana,Georgia State,0,40,38
+13,Liberty,Missouri State,0,52,29
+13,Sam Houston,FIU,0,16,28
+13,New Mexico State,Middle Tennessee,0,35,49
+13,Virginia,Virginia Tech,0,37,13
+13,Troy,Arkansas State,0,7,21
+13,South Carolina,Clemson,0,17,21
+13,SMU,Stanford,0,34,35
+13,Penn State,Maryland,0,27,26
+13,Tulane,South Florida,0,24,34
+13,UTEP,Northern Illinois,0,24,31
+13,UMass,Bowling Green,0,16,13
+13,Jacksonville State,Delaware,0,28,14
+13,UAB,North Texas,0,8,23
+13,Michigan State,Rutgers,0,25,21
+13,Boise State,Colorado State,0,49,28
+13,Kansas,Oklahoma State,0,47,49
+13,San Diego State,Washington State,0,14,20
+13,Pittsburgh,California,0,17,41
+13,Nevada,UNLV,0,14,34
+13,Texas State,Utah State,0,31,37
+13,Oregon State,Fresno State,0,38,10
+13,Sacramento State,Hawaii,0,13,16
