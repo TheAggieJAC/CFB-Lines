@@ -108,6 +108,44 @@ select{font:inherit; font-size:16px; padding:10px; border-radius:8px; border:1px
 .bet .edge{text-align:right}
 .bet .edge .n{font-family:var(--mono); font-weight:600; font-size:22px; color:var(--accent)}
 .bet .edge .l{font-size:11px; text-transform:uppercase; letter-spacing:.6px; color:var(--muted)}
+/* playoff */
+.po-wrap{display:grid; grid-template-columns:230px 1fr; gap:20px; align-items:start}
+.po-wrap > div{min-width:0}
+.po-side{display:grid; gap:14px}
+.po-list{display:grid; gap:2px}
+.po-row{display:grid; grid-template-columns:24px 8px 1fr auto; gap:8px; align-items:center; padding:5px 8px; border-radius:4px; background:var(--surface); font-size:14px}
+.po-row .rank{font-family:var(--mono); color:var(--muted); font-size:12px; text-align:right}
+.po-row .rec{font-family:var(--mono); font-size:12px; color:var(--muted)}
+.po-row.in .nm{font-weight:600}
+.po-row.out{opacity:.6}
+.po-row .sd{font-family:var(--mono); font-size:10px; padding:1px 5px; border-radius:99px; background:var(--accent-soft); color:var(--accent); margin-left:6px}
+.po-tools{display:flex; gap:6px; flex-wrap:wrap; margin-bottom:12px}
+.po-tools button{font:inherit; font-size:13px; padding:6px 12px; border-radius:99px; border:1px solid var(--line); background:transparent; color:var(--ink); cursor:pointer}
+.po-tools button:hover{border-color:var(--accent)}
+.bracket{display:grid; grid-template-columns:repeat(4,minmax(200px,1fr)); gap:14px; overflow-x:auto; padding-bottom:6px}
+.round{display:flex; flex-direction:column; justify-content:space-around; gap:10px; min-height:100%}
+.round-h{font-family:var(--display); font-weight:800; font-style:italic; text-transform:uppercase; color:var(--muted); font-size:15px; letter-spacing:.4px; margin-bottom:2px}
+.bcol{display:grid; grid-template-rows:auto 1fr}
+.mu{padding:8px; display:grid; gap:4px}
+.mu .slot{display:grid; grid-template-columns:22px 8px 1fr auto; gap:7px; align-items:center; width:100%; font:inherit; font-size:14px; text-align:left; padding:6px 7px; border-radius:6px; border:1px solid transparent; background:rgba(255,255,255,.03); color:var(--ink); cursor:pointer}
+.mu .slot:hover:not([disabled]){border-color:var(--accent)}
+.mu .slot[disabled]{cursor:default; color:var(--muted); font-style:italic}
+.mu .slot .sd{font-family:var(--mono); font-size:11px; color:var(--muted); text-align:right}
+.mu .slot .swatch{min-height:18px}
+.mu .slot .rt{font-family:var(--mono); font-size:12px; color:var(--muted)}
+.mu .slot.won{border-color:var(--accent); background:var(--accent-soft); font-weight:600}
+.mu .slot.lost{opacity:.45; text-decoration:line-through}
+.mu .ln{font-size:12px; color:var(--muted); padding:2px 4px 0; display:flex; justify-content:space-between; gap:8px}
+.mu .ln b{font-family:var(--mono); color:var(--accent); font-weight:600; white-space:nowrap}
+.mu .ln span{white-space:nowrap}
+.mu .site-tag{font-size:10px; text-transform:uppercase; letter-spacing:.6px; color:var(--muted); padding:0 4px}
+.champ{margin-top:16px; padding:16px; display:flex; gap:14px; align-items:center}
+.champ .big{font-family:var(--display); font-weight:800; font-style:italic; font-size:36px; line-height:1}
+.odds{display:grid; gap:3px}
+.odds .o{display:grid; grid-template-columns:1fr 46px; gap:8px; align-items:center; font-size:13px}
+.odds .bar{height:6px; border-radius:3px; background:var(--accent); margin-top:2px}
+.odds .pct{font-family:var(--mono); text-align:right; font-size:12px}
+@media (max-width:860px){ .po-wrap{grid-template-columns:1fr} .po-side{order:2} }
 footer{margin-top:28px; border-top:1px solid var(--line); padding-top:12px}
 @media (max-width:560px){
   .pickers{grid-template-columns:1fr}
@@ -159,6 +197,7 @@ html[data-skin="c"] #pop{background:#0B1A3D; border-color:rgba(53,224,255,.4)}
     <a href="#line-maker" data-v="line-maker">Line Maker</a>
     <a href="#rankings" data-v="rankings">Rankings</a>
     <a href="#best-bets" data-v="best-bets">Claude's Best Bets</a>
+    <a href="#playoff" data-v="playoff">Playoff</a>
   </nav>
 </header>
 
@@ -207,6 +246,32 @@ html[data-skin="c"] #pop{background:#0B1A3D; border-color:rgba(53,224,255,.4)}
   <p class="sub" id="bets-sub"></p>
   <div class="bets" id="bets"></div>
   <p class="note" style="margin-top:16px">For fun, not financial advice. "Strong" means both teams show up in plenty of betting lines and the book number is a current line. "Lean" means one side is rated mostly from SP+, or the book number is the Sunday opener and may have moved. A gap of 2–3 points is within this model's normal error, so treat the biggest gaps with the most skepticism, not the most confidence.</p>
+</section>
+
+<section class="view" id="v-playoff">
+  <h2>Playoff bracket</h2>
+  <p class="sub" id="po-sub"></p>
+  <div class="po-wrap">
+    <div class="po-side">
+      <div>
+        <div class="list-head" id="po-rank-head">CFP Top 25</div>
+        <div class="po-list" id="po-list"></div>
+      </div>
+      <div>
+        <div class="list-head">Title odds by my numbers</div>
+        <div class="odds" id="po-odds"></div>
+      </div>
+    </div>
+    <div>
+      <div class="po-tools">
+        <button type="button" id="po-chalk">Fill with my favorites</button>
+        <button type="button" id="po-reset">Clear bracket</button>
+      </div>
+      <div class="bracket" id="bracket"></div>
+      <div class="card champ" id="champ" aria-live="polite"></div>
+      <p class="note" style="margin-top:12px">Tap a team to send it to the next round. The cyan number under each game is my line, and the percentage is the favorite's chance to win. First-round games are at the higher seed's stadium, so they include about <span id="po-hfa"></span> points of home field; quarterfinals on are neutral sites. Changing an early pick clears any later picks that depended on it. Your picks are saved in this browser only.</p>
+    </div>
+  </div>
 </section>
 
 <footer class="note" id="foot"></footer>
@@ -353,8 +418,122 @@ document.getElementById('bets').innerHTML = bets.map(g => `<article class="card 
 
 document.getElementById('foot').innerHTML = `Ratings are scaled so an average FBS team is 50, and every point of rating is worth a point on the spread. They blend this season's sportsbook spreads, final scores, and ESPN's SP+ ratings, with recent weeks counting most. This week's lines are left out of the ratings, so my number is an independent read. Data through week ${DATA.week-1}.` + (DATA.adjustments && Object.keys(DATA.adjustments).length ? '<br>Injury and news adjustments this week: ' + Object.entries(DATA.adjustments).map(([t,a]) => `${esc(t)} ${a.pts>0?'+':''}${a.pts} (${esc(a.note)})`).join('; ') + '.' : '');
 
+
+/* ---------- Playoff ---------- */
+(function(){
+  const P = DATA.playoff, sec = document.getElementById('v-playoff');
+  if (!P || !P.seeds || P.seeds.length !== 12 || !P.seeds.every(n => T[n])){
+    document.getElementById('po-sub').textContent = 'Playoff rankings will show up here once the committee releases them.';
+    sec.querySelector('.po-wrap').style.display = 'none'; return;
+  }
+  document.getElementById('po-hfa').textContent = DATA.hfa.toFixed(1);
+  const SEEDS = P.seeds, seedOf = {}; SEEDS.forEach((n,i) => seedOf[n] = i+1);
+  const asOf = new Date(P.as_of + 'T12:00:00').toLocaleDateString('en-US',{month:'short', day:'numeric'});
+  document.getElementById('po-sub').textContent = P.final
+    ? `The official 12-team field from the committee's final rankings (${asOf}). Pick a winner in every game; each matchup shows my line from the current power ratings.`
+    : `The bracket as it would stand using the committee's ${asOf} rankings. The official field comes out on Selection Sunday. Pick a winner in every game; each matchup shows my line from the current power ratings.`;
+  document.getElementById('po-rank-head').textContent = `CFP Top 25 · ${asOf}`;
+
+  // bracket structure (top to bottom so each column lines up with the next)
+  const S = n => ({seed:n}), W = id => ({g:id});
+  const G = [
+    {id:'r1a', rd:0, a:S(8),  b:S(9),  home:true},
+    {id:'r1b', rd:0, a:S(5),  b:S(12), home:true},
+    {id:'r1c', rd:0, a:S(6),  b:S(11), home:true},
+    {id:'r1d', rd:0, a:S(7),  b:S(10), home:true},
+    {id:'qa', rd:1, a:S(1), b:W('r1a')}, {id:'qb', rd:1, a:S(4), b:W('r1b')},
+    {id:'qc', rd:1, a:S(3), b:W('r1c')}, {id:'qd', rd:1, a:S(2), b:W('r1d')},
+    {id:'sa', rd:2, a:W('qa'), b:W('qb')}, {id:'sb', rd:2, a:W('qc'), b:W('qd')},
+    {id:'f',  rd:3, a:W('sa'), b:W('sb')}
+  ];
+  const ROUNDS = ['First round','Quarterfinals','Semifinals','Championship'];
+  const KEY = 'cfb-bracket-' + P.as_of + '-' + SEEDS.join('|');
+  let picks = {};
+  try { picks = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch(e){ picks = {}; }
+  const save = () => { try { localStorage.setItem(KEY, JSON.stringify(picks)); } catch(e){} };
+
+  const margin = (g, a, b) => T[a].rating - T[b].rating + (g.home ? DATA.hfa : 0); // for side a (a is higher seed / home in rd 0)
+  function resolve(){ // returns {id:[teamA, teamB]} and drops picks that no longer fit
+    const who = {};
+    const src = s => s.seed ? SEEDS[s.seed-1] : (picks[s.g] || null);
+    G.forEach(g => {
+      const a = src(g.a), b = src(g.b); who[g.id] = [a, b];
+      if (picks[g.id] && picks[g.id] !== a && picks[g.id] !== b) delete picks[g.id];
+    });
+    return who;
+  }
+  function lineFor(g, a, b){
+    const m = margin(g, a, b), r = Math.round(m*2)/2;
+    const txt = r === 0 ? "Pick'em" : r > 0 ? `${a} −${fmt(r)}` : `${b} −${fmt(-r)}`;
+    return {m, txt};
+  }
+  function slot(g, team, other){
+    if (!team) return `<button type="button" class="slot" disabled><span class="sd"></span><span class="swatch" style="background:var(--line)"></span><span>Winner of ${g.rd===1?'first round':'previous game'}</span><span></span></button>`;
+    const t = T[team], p = picks[g.id];
+    const cls = p ? (p === team ? 'won' : 'lost') : '';
+    return `<button type="button" class="slot ${cls}" data-g="${g.id}" data-t="${esc(team)}" ${other?'':'disabled'} aria-pressed="${p===team}" aria-label="Pick ${esc(team)}"><span class="sd">${seedOf[team]}</span><span class="swatch" style="background:${t.color}"></span><span>${esc(team)}</span><span class="rt">${t.rating.toFixed(1)}</span></button>`;
+  }
+  function render(){
+    const who = resolve(); save();
+    const cols = ROUNDS.map((name, rd) => {
+      const games = G.filter(g => g.rd === rd).map(g => {
+        const [a, b] = who[g.id];
+        let ln = '<span>Line once both teams are set</span>';
+        if (a && b){ const l = lineFor(g, a, b), wp = winProb(l.m); const fav = l.m >= 0 ? a : b; ln = `<span><b>${esc(l.txt)}</b></span><span title="${esc(fav)} win chance">${Math.round(Math.max(wp,1-wp)*100)}%</span>`; }
+        const tag = g.rd === 0 && a ? `<div class="site-tag">at ${esc(a)}</div>` : g.rd === 3 ? '<div class="site-tag">Las Vegas</div>' : '<div class="site-tag">Neutral site</div>';
+        return `<div class="card mu">${tag}${slot(g, a, b)}${slot(g, b, a)}<div class="ln">${ln}</div></div>`;
+      }).join('');
+      return `<div class="bcol"><div class="round-h">${name}</div><div class="round">${games}</div></div>`;
+    });
+    document.getElementById('bracket').innerHTML = cols.join('');
+    document.querySelectorAll('#bracket .slot[data-g]').forEach(b => b.addEventListener('click', () => {
+      const id = b.dataset.g, t = b.dataset.t;
+      picks[id] = picks[id] === t ? undefined : t; if (!picks[id]) delete picks[id];
+      render();
+    }));
+    // champion card
+    const ch = picks.f, done = G.every(g => picks[g.id]);
+    let odds = 1, upsets = 0;
+    G.forEach(g => { const [a,b] = who[g.id], p = picks[g.id]; if (!p || !a || !b) return;
+      const wpA = winProb(margin(g, a, b)), pw = p === a ? wpA : 1 - wpA; odds *= pw; if (pw < 0.5) upsets++; });
+    const picked = Object.keys(picks).length;
+    document.getElementById('champ').innerHTML = ch
+      ? `<span class="swatch" style="background:${T[ch].color};min-height:44px"></span><div><div class="note">Your national champion</div><div class="big">${esc(ch)}</div><div class="note">${done ? `By my numbers this exact bracket hits about 1 in ${Math.max(1, Math.round(1/odds)).toLocaleString()}` : `${picked} of 11 games picked`}. ${upsets} pick${upsets===1?'':'s'} against my line.</div></div>`
+      : `<div><div class="note">${picked} of 11 games picked</div><div class="note">Pick all the way through the championship to crown a winner.</div></div>`;
+  }
+  // exact title odds from ratings (ignores your picks)
+  function titleOdds(){
+    const dist = {};
+    G.forEach(g => {
+      const side = s => s.seed ? {[SEEDS[s.seed-1]]:1} : dist[s.g];
+      const A = side(g.a), B = side(g.b), out = {};
+      for (const a in A) for (const b in B){
+        const p = A[a]*B[b], w = winProb(margin(g, a, b));
+        out[a] = (out[a]||0) + p*w; out[b] = (out[b]||0) + p*(1-w);
+      }
+      dist[g.id] = out;
+    });
+    return Object.entries(dist.f).sort((x,y) => y[1]-x[1]);
+  }
+  const od = titleOdds(), top = od[0][1];
+  document.getElementById('po-odds').innerHTML = od.map(([n,p]) => `<div class="o"><div>${esc(n)} <span class="note">(${seedOf[n]})</span><div class="bar" style="width:${(p/top*100).toFixed(0)}%;background:${T[n].color}"></div></div><span class="pct">${p<0.005?'<1':Math.round(p*100)}%</span></div>`).join('');
+  // rankings list
+  const inField = new Set(SEEDS), notes = P.notes || {};
+  const rows = P.top25.map(([n, rec], i) => {
+    const t = T[n]; const s = seedOf[n];
+    return `<div class="po-row ${s?'in':'out'}" title="${t?`Claude #${t.rank}, rating ${t.rating.toFixed(1)}`:''}"><span class="rank">${i+1}</span><span class="swatch" style="background:${t?t.color:'var(--line)'}"></span><span class="nm">${esc(n)}${s?`<span class="sd">${s} seed</span>`:''}</span><span class="rec">${esc(rec)}</span></div>`;
+  });
+  SEEDS.filter(n => !P.top25.some(r => r[0] === n)).forEach(n => rows.push(`<div class="po-row in" title="${esc(notes[n]||'')}"><span class="rank">NR</span><span class="swatch" style="background:${T[n].color}"></span><span class="nm">${esc(n)}<span class="sd">${seedOf[n]} seed</span></span><span class="rec"></span></div>`));
+  document.getElementById('po-list').innerHTML = rows.join('') + Object.entries(notes).map(([n,x]) => `<p class="note" style="margin:6px 0 0">${esc(n)}: ${esc(x)}.</p>`).join('');
+  document.getElementById('po-reset').addEventListener('click', () => { picks = {}; render(); });
+  document.getElementById('po-chalk').addEventListener('click', () => {
+    picks = {}; G.forEach(g => { const [a,b] = resolve()[g.id]; picks[g.id] = margin(g, a, b) >= 0 ? a : b; }); render();
+  });
+  render();
+})();
+
 /* ---------- Routing ---------- */
-const VIEWS = ["home","line-maker","rankings","best-bets"];
+const VIEWS = ["home","line-maker","rankings","best-bets","playoff"];
 function route(){
   const h = (location.hash||'').slice(1); const v = VIEWS.includes(h) ? h : 'home';
   VIEWS.forEach(x => document.getElementById('v-'+x).classList.toggle('on', x===v));

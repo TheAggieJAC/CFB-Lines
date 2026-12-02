@@ -34,7 +34,10 @@ for g in m.lines[m.lines.week == cur].itertuples():
                       edge=round(float(cm - g.margin), 2), book_src=getattr(g,'src','close')))
 out = dict(updated=datetime.date.today().isoformat(), week=cur, hfa=round(float(hfa), 2),
            offset=round(float(off), 3), method=dict(m.P), teams=teams, games=games,
-           adjustments=ADJ, backtest_note="Predicting week-%d lines from data through week %d: mean miss %.2f pts" % (cur, cur-1, m.backtest(m.P, (cur,))[0]))
+           adjustments=ADJ,
+           playoff=(json.load(open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "playoff.json")))
+                    if os.path.exists(os.path.join(os.path.dirname(os.path.abspath(__file__)), "playoff.json")) else None),
+           backtest_note="Predicting week-%d lines from data through week %d: mean miss %.2f pts" % (cur, cur-1, m.backtest(m.P, (cur,))[0]))
 json.dump(out, open(os.path.join(os.path.dirname(os.path.abspath(__file__)), "data.json"), "w"), indent=1)
 print(out["backtest_note"], "HFA", out["hfa"])
 for g in games: print(f"{g['away']:>15} @ {g['home']:<15} book {g['book_margin']:+.1f} claude {g['claude_margin']:+.1f} edge {g['edge']:+.1f}  ranks {g['away_rank']}/{g['home_rank']}")

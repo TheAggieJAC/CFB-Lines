@@ -1,0 +1,14 @@
+{
+ "as_of": "2026-12-01",
+ "label": "CFP committee rankings, Dec. 1 (projected bracket)",
+ "final": false,
+ "top25": [
+  ["Georgia", "11-1"], ["Utah", "12-0"], ["Texas", "10-2"], ["Notre Dame", "11-1"], ["Tennessee", "10-2"],
+  ["Miami", "11-1"], ["Wake Forest", "11-1"], ["BYU", "10-2"], ["Texas Tech", "11-1"], ["Iowa", "10-2"],
+  ["Indiana", "10-2"], ["USC", "9-3"], ["Alabama", "9-3"], ["UCLA", "10-2"], ["Oklahoma", "8-4"],
+  ["Arizona", "9-3"], ["Oregon", "8-4"], ["Houston", "9-3"], ["Florida", "8-4"], ["Ohio State", "8-4"],
+  ["Ole Miss", "8-4"], ["Washington", "8-4"], ["Auburn", "8-4"], ["Kentucky", "8-4"], ["Wisconsin", "8-4"]
+ ],
+ "seeds": ["Georgia", "Utah", "Texas", "Notre Dame", "Tennessee", "Miami", "Wake Forest", "BYU", "Texas Tech", "Iowa", "Indiana", "Boise State"],
+ "notes": {"Boise State": "Highest-ranked Group of Six team (unranked); automatic bid"}
+}
