@@ -1771,25 +1771,29 @@
  ],
  "adjustments": {},
  "playoff": {
-  "as_of": "2026-12-01",
-  "label": "CFP committee rankings, Dec. 1 (projected bracket)",
-  "final": false,
+  "as_of": "2026-12-06",
+  "label": "CFP committee final rankings, Dec. 6 (official bracket)",
+  "final": true,
   "top25": [
    [
     "Georgia",
-    "11-1"
+    "12-1"
    ],
    [
     "Utah",
-    "12-0"
-   ],
-   [
-    "Texas",
-    "10-2"
+    "13-0"
    ],
    [
     "Notre Dame",
     "11-1"
+   ],
+   [
+    "Wake Forest",
+    "12-1"
+   ],
+   [
+    "Texas",
+    "10-3"
    ],
    [
     "Tennessee",
@@ -1797,26 +1801,22 @@
    ],
    [
     "Miami",
-    "11-1"
-   ],
-   [
-    "Wake Forest",
-    "11-1"
+    "11-2"
    ],
    [
     "BYU",
     "10-2"
    ],
    [
+    "Indiana",
+    "11-2"
+   ],
+   [
     "Texas Tech",
-    "11-1"
+    "11-2"
    ],
    [
     "Iowa",
-    "10-2"
-   ],
-   [
-    "Indiana",
     "10-2"
    ],
    [
@@ -1828,12 +1828,12 @@
     "9-3"
    ],
    [
-    "UCLA",
-    "10-2"
-   ],
-   [
     "Oklahoma",
     "8-4"
+   ],
+   [
+    "UCLA",
+    "10-3"
    ],
    [
     "Arizona",
@@ -1879,19 +1879,19 @@
   "seeds": [
    "Georgia",
    "Utah",
-   "Texas",
    "Notre Dame",
+   "Wake Forest",
+   "Texas",
    "Tennessee",
    "Miami",
-   "Wake Forest",
    "BYU",
+   "Indiana",
    "Texas Tech",
    "Iowa",
-   "Indiana",
    "Boise State"
   ],
   "notes": {
-   "Boise State": "Highest-ranked Group of Six team (unranked); automatic bid"
+   "Boise State": "Pac-12 champion, highest-ranked Group of Six team (unranked); automatic bid"
   }
  },
  "backtest_note": "Predicting week-14 lines from data through week 13: mean miss 2.19 pts"
